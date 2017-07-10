@@ -1,0 +1,1 @@
+Jew (**J**ava log vi**EW**) is a log file viewer. Besides standard functions like tail and highlighting it has a few cool features like collapsing of stacktraces, quick by-thread filter, superfast scrolling etc.
