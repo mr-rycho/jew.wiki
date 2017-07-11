@@ -15,3 +15,9 @@ Before:
 After:
 
 ![](https://github.com/mr-rycho/jew-wiki/blob/master/jew2-2-after.png)
+
+## Highlighting
+
+The highlighting configuration dialog:
+
+![](https://github.com/mr-rycho/jew-wiki/blob/master/jew3.png)
