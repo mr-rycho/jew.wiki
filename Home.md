@@ -67,4 +67,10 @@ Jew is mainly by keyboard. Press F1 to see a help dialog.
 
 # Top panel
 
-// TODO
+![](https://github.com/mr-rycho/jew-wiki/blob/master/jew4.png)
+
+Below the title bar:
+* top left - the four numbers represent: position in filtered lines, number of filtered lines, position in source file, number of lines in source file
+* top right - whether tail is on or off
+* bottom left - list of enabled filters
+* bottom right - list of thread chosen for thread list filter
