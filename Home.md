@@ -33,3 +33,8 @@ Jew can filter the log file by thread name and it does not require you to type t
 ### Filtering by position in file (keys: [, ], {, } )
 
 You can filter out lines that are before some given line, after some other line or both. Press "[" or "]" tu turn on "before" or "after" filter respectively. Press "{" or "}" to turn it off.
+
+### Filtering by regular expression (key: shift + r)
+
+Type in a regular expression, check the checkboxes and press enter.
+
