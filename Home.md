@@ -38,3 +38,13 @@ You can filter out lines that are before some given line, after some other line 
 
 Type in a regular expression, check the checkboxes and press enter.
 
+# Keyboard shortcuts
+
+Jew is mainly by keyboard. Press F1 to see a help dialog.
+
+* ` (backtick) - toggle tail on/off . Note that scrolling up, clicking on a line, moving the selection with cursor or searching backwards with turn the tail off automatically
+* shift + h - open highlighting dialog. Here you can configure regular expression and back/foreground colors. Note, that the configuration is always written to a single file in your home directory so beware of it when multiple jew instances are open.
+
+# Top panel
+
+// TODO
