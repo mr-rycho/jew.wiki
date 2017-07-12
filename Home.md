@@ -51,6 +51,13 @@ Jew is mainly by keyboard. Press F1 to see a help dialog.
 * [, ], {, } - turn on/off before/after filter
 * t - toggle thread filter. jew can parse lines and extract thread names (has a few built in patterns). this filter allows to quickly switch to a view where only lines belonging to a given thread are presented
 * shift + r - configure filter by regular expression. This expression can be inverted so only not matching lines are filtered
+* ctrl + t - mark thread for thread list filter. see below
+* ctrl + shift + t - activate thread list filter. allows to filter lines that belong only to a few given threads. This is similar to the 't' option but for more than one thread. also it is faster to use ctrl+t/ctrl+shift+t shortcuts to pick threads than to type their names manually in regexp filter window (shift+r)
+* shift + t - activate indenting by thread name. makes log lines appear with an indent whose size is randomly assigned to threads. this is intended to make a bit easier to analyze thread interleaving.
+* shift + c - toggle class name collapse. removes or partially removes class names. intended for better readability
+* ctrl + s - save filtered lines to file
+* ctrl + c - copy filtered lines to clipboard
+
 
 # Top panel
 
