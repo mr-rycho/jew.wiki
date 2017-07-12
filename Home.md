@@ -57,7 +57,13 @@ Jew is mainly by keyboard. Press F1 to see a help dialog.
 * shift + c - toggle class name collapse. removes or partially removes class names. intended for better readability
 * ctrl + s - save filtered lines to file
 * ctrl + c - copy filtered lines to clipboard
+* ctrl + shift + ,/. - navigate through exception causes
+* shift + i - toggle window title
 
+## Mouse
+
+* ctrl + mouse wheel - speed x 10
+* ctrl + shift + mouse wheel - speed x 100
 
 # Top panel
 
