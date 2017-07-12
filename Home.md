@@ -44,6 +44,13 @@ Jew is mainly by keyboard. Press F1 to see a help dialog.
 
 * ` (backtick) - toggle tail on/off . Note that scrolling up, clicking on a line, moving the selection with cursor or searching backwards with turn the tail off automatically
 * shift + h - open highlighting dialog. Here you can configure regular expression and back/foreground colors. Note, that the configuration is always written to a single file in your home directory so beware of it when multiple jew instances are open.
+* shift + s - toggle stack collapse; there are three modes: not collapsing, collapse the whole stacktrace, collapse but leave 4 lines of every cause
+* ctrl + f - open search dialog
+* f3 - search again (in direction chosen in the search dialog)
+* ctrl + ,/. - search again up/down
+* [, ], {, } - turn on/off before/after filter
+* t - toggle thread filter. jew can parse lines and extract thread names (has a few built in patterns). this filter allows to quickly switch to a view where only lines belonging to a given thread are presented
+* shift + r - configure filter by regular expression. This expression can be inverted so only not matching lines are filtered
 
 # Top panel
 
