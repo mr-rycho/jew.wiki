@@ -73,7 +73,7 @@ Below the title bar:
 * top left - the four numbers represent: position in filtered lines, number of filtered lines, position in source file, number of lines in source file
 * top right - whether tail is on or off
 * bottom left - list of enabled filters
-* bottom right - list of thread chosen for thread list filter
+* bottom right - list of threads chosen for thread list filter
 
 
 # Inside
