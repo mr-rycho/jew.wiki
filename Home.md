@@ -74,3 +74,8 @@ Below the title bar:
 * top right - whether tail is on or off
 * bottom left - list of enabled filters
 * bottom right - list of thread chosen for thread list filter
+
+
+# Inside
+
+Jew reads and indexes lines instead of keeping the whole file in memory. Therefore it "should" be capable of viewing "large" files sacrificing a bit of speed.
