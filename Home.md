@@ -38,6 +38,10 @@ You can filter out lines that are before some given line, after some other line 
 
 Type in a regular expression, check the checkboxes and press enter.
 
+## Bookmarks
+
+Press `ctrl`+`shift`+_num_ to set a bookmark. Press `ctrl`+_num_ to go to a bookmark.
+
 # Keyboard shortcuts
 
 Jew is mainly by keyboard. Press F1 to see a help dialog.
