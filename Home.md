@@ -42,6 +42,12 @@ Type in a regular expression, check the checkboxes and press enter.
 
 Press `ctrl`+`shift`+_num_ to set a bookmark. Press `ctrl`+_num_ to go to a bookmark.
 
+## Parsing
+
+You can type in a regexp to filter out thread name to be used in quick by-thread filter. Press `ctrl`+`shift`+`p`.
+
+![](https://github.com/mr-rycho/jew-wiki/blob/master/jew5b.png)
+
 # Keyboard shortcuts
 
 Jew is mainly by keyboard. Press F1 to see a help dialog.
