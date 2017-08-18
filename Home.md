@@ -64,11 +64,15 @@ Jew is mainly by keyboard. Press F1 to see a help dialog.
 * ctrl + t - mark thread for thread list filter. see below
 * ctrl + shift + t - activate thread list filter. allows to filter lines that belong only to a few given threads. This is similar to the 't' option but for more than one thread. also it is faster to use ctrl+t/ctrl+shift+t shortcuts to pick threads than to type their names manually in regexp filter window (shift+r)
 * shift + t - activate indenting by thread name. makes log lines appear with an indent whose size is randomly assigned to threads. this is intended to make a bit easier to analyze thread interleaving.
+* ctrl + shift + p - open parsing dialog. allows to define a regular expression that will extract thread names from lines that can be used by quick by-thread filter (`t`).
 * shift + c - toggle class name collapse. removes or partially removes class names. intended for better readability
 * ctrl + s - save filtered lines to file
 * ctrl + c - copy filtered lines to clipboard
+* ctrl + shift + c - copy current line to clipboard
 * ctrl + shift + ,/. - navigate through exception causes
 * shift + i - toggle window title
+* ctrl + sh + [0-9] - toggle bookmark
+* ctrl + [0-9] - goto bookmark
 
 ## Mouse
 
